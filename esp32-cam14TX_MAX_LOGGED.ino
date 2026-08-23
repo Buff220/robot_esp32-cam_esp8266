@@ -9,10 +9,10 @@
 // ============================================================
 //  !! CONFIGURE THESE !!
 // ============================================================
-#define WIFI_SSID        "Katv1-5"
+#define WIFI_SSID        "Katv1-5" //dang it
 #define WIFI_PASSWORD    "25022007"
 
-#define GEMINI_API_KEY   "AIzaSyCnJX3mVh1KvgFHfR6Th023psSo74W9eOA"
+#define GEMINI_API_KEY   "AIzaSyCnJX3mVh1KvgFHfR6Th023psSo74W9eOA" // -->already revoked
 #define GEMINI_MODEL     "gemini-3.5-flash-lite"
 
 #define CONTROL_PORT     4242
